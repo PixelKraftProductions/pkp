@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "2026-11-30-01",
+  "passages": [
+    {
+      "id": "morning-notes-en",
+      "version": 1,
+      "title": "A Calm Start",
+      "language": "en",
+      "layouts": [
+        "en_qwerty"
+      ],
+      "difficulty": "beginner",
+      "testEligible": false,
+      "text": "the morning is calm and the air is cool. a small bird sits near the open window. i make tea, read a page, and plan the day. a short walk helps me feel ready. simple steps can make a good start."
+    },
+    {
+      "id": "shared-work-en",
+      "version": 1,
+      "title": "A Shared Plan",
+      "language": "en",
+      "layouts": [
+        "en_qwerty"
+      ],
+      "difficulty": "intermediate",
+      "testEligible": false,
+      "text": "Mira opens the community room at 8:30. Neighbours bring books, fresh fruit, and a list of ideas. They share each task, check the schedule, and leave a clear note for the next group. A friendly plan saves time and helps everyone take part."
+    },
+    {
+      "id": "careful-work-en",
+      "version": 1,
+      "title": "Careful Work",
+      "language": "en",
+      "layouts": [
+        "en_qwerty"
+      ],
+      "difficulty": "expert",
+      "testEligible": false,
+      "text": "At 9:15, review the list: 12 files, 4 notes, and 3 open tasks. Save each change; check the name, date, and total (100%). A clear plan-plus steady practice-turns small steps into reliable results!"
+    },
+    {
+      "id": "inscript-simple-hi",
+      "version": 1,
+      "title": "सुबह का अभ्यास",
+      "language": "hi",
+      "layouts": [
+        "hi_inscript"
+      ],
+      "difficulty": "beginner",
+      "testEligible": false,
+      "text": "सुबह रवि फिर सीमा साथ पढ़ते हैं। वे सरल शब्द लिखते हैं फिर हर दिन नया अभ्यास करते हैं। सही गति से काम करने पर उनका भरोसा बढ़ता है।"
+    },
+    {
+      "id": "inscript-story-hi",
+      "version": 1,
+      "title": "सीखने की राह",
+      "language": "hi",
+      "layouts": [
+        "hi_inscript"
+      ],
+      "difficulty": "intermediate",
+      "testEligible": false,
+      "text": "रीना फिर सीमा हिंदी सीखने के लिए रोज अभ्यास करती हैं। वे पहले अक्षरों को ध्यान से पढ़ती हैं, फिर छोटे शब्द लिखती हैं फिर अंत में एक कहानी पढ़ती हैं। गलती होने पर वे घबराती नहीं, सही रूप देखकर उसे दोहराती हैं।"
+    },
+    {
+      "id": "inscript-fluent-hi",
+      "version": 1,
+      "title": "नई दिशा",
+      "language": "hi",
+      "layouts": [
+        "hi_inscript"
+      ],
+      "difficulty": "expert",
+      "testEligible": false,
+      "text": "क्षमता अभ्यास से निखरती है। विद्यार्थी ज्ञान, प्रश्न फिर उत्तर को ध्यान से पढ़ते हैं। कठिन शब्दों को फिर लिखें, विराम चिह्न सही रखें फिर हर पंक्ति को स्पष्ट बनाएं। निरंतर प्रयास से भाषा फिर गति दोनों में सुधार आता है।"
+    },
+    {
+      "id": "remington-simple-hi",
+      "version": 1,
+      "title": "सरल अभ्यास",
+      "language": "hi",
+      "layouts": [
+        "hi_remington"
+      ],
+      "difficulty": "beginner",
+      "testEligible": false,
+      "text": "सुबह किसान नगर में काम करता है फिर माली जल लाता है। माता पानी पीती है फिर बालक फल लाता है।"
+    },
+    {
+      "id": "remington-story-hi",
+      "version": 1,
+      "title": "परिवार फिर समय",
+      "language": "hi",
+      "layouts": [
+        "hi_remington"
+      ],
+      "difficulty": "intermediate",
+      "testEligible": false,
+      "text": "किसान नगर में काम करता है। माता पानी पीती है फिर पिता समय पर काम करता है। बालिका पुस्तक पढ़ती है, कवि गीत गाता है फिर साथी संगीत सुनता है। परिवार सरल काम करता है फिर नया दिन सफल बनाता है।"
+    },
+    {
+      "id": "remington-number-hi",
+      "version": 1,
+      "title": "अंक फिर अभ्यास",
+      "language": "hi",
+      "layouts": [
+        "hi_remington"
+      ],
+      "difficulty": "expert",
+      "testEligible": false,
+      "text": "साल 2026 में किसान नगर में काम करता है। माता 12 फल लाती है फिर पिता 4 पुस्तक पढ़ता है। 2026/27 में समय पर अभ्यास करें।"
+    },
+    {
+      "id": "timed-test-en-30m",
+      "version": 1,
+      "title": "Everyday English — 30 Minute Test",
+      "language": "en",
+      "layouts": [
+        "en_qwerty"
+      ],
+      "difficulty": "intermediate",
+      "testEligible": true,
+      "text": "The morning market wakes before the streets become busy. Shopkeepers lift the shutters, arrange fresh fruit, and sweep the space in front of their stalls. A baker places warm bread near the window while a tea seller pours the first cups of the day. Neighbours stop to ask about one another and compare the prices of vegetables. The market is more than a place to shop. It is where familiar faces meet, small plans are made, and the whole neighbourhood begins its day together. Sorting household waste starts with a few simple containers. Paper and clean cardboard can be kept dry, while glass and metal are collected separately where local rules allow. Food scraps may be composted in a suitable bin. Before placing an item aside, it helps to check the recycling guide for the area. Small habits are easier to maintain when every person at home knows what goes where. Careful sorting can reduce waste and keep useful materials in circulation. Learning a new skill rarely happens in one afternoon. At first, the steps may feel unfamiliar, and small mistakes can be frustrating. A clear goal helps a learner focus on one part at a time. Regular practice makes each action more natural, while useful feedback shows what to try next. Progress may be slow from day to day, yet it becomes easier to see over several weeks. Patience and curiosity turn practice into steady improvement. The local bus connects the railway station with schools, offices, and homes across town. At each stop, passengers make room for someone getting on or off. The driver follows a familiar route but stays alert to traffic and road work. A clear sign helps new riders know where to wait. When the bus arrives on time, people can plan their day with more confidence. Public transport works best when riders share space and treat one another with patience. A small shop runs smoothly when its owner keeps a clear record of stock and daily sales. Before opening, the shelves are checked and the counter is made ready. A friendly greeting helps customers feel welcome, while honest information builds trust. At the end of the day, the owner notes what sold well and what needs to be ordered. Careful planning does not remove every challenge, but it helps a business make thoughtful decisions and serve its community. At the station, travellers check the display and find their platform. A train arrives with a soft rumble, and the doors open to let people step inside. From the window, the city gives way to fields, bridges, and small villages. Some passengers read, while others watch the changing view. A shared journey can feel peaceful when everyone has time to look around. By the time the train reaches its destination, the landscape has told a quiet story of places along the way. On the weekend, the family chooses a meal that everyone can help prepare. One person washes the vegetables, another measures the rice, and someone else sets the table. They follow the recipe but also make room for familiar flavours. While the food cooks, the kitchen fills with conversation. When the meal is ready, everyone sits down together. The best part is not a perfect dish; it is the time spent sharing work and enjoying the result. On a clear night, a little distance from bright street lights can reveal many stars. The moon changes shape as the days pass, and a planet may appear as a steady point of light. A simple sky map can help a beginner recognise a few patterns. There is no need for special equipment to start looking up. Quiet observation encourages questions about distance, motion, and the vast space beyond our world. A steady routine can make a busy day easier to manage. Many people begin by drinking water, opening a window, and deciding which task matters most. Short breaks help the mind return to work with fresh attention. A simple meal and a brief walk can restore energy in the afternoon. The goal is not to fill every minute. It is to leave enough room for useful work, rest, and time with people who matter. The public library opens its doors soon after sunrise. A few readers choose a quiet desk, and students gather around a table with their notes. The librarian returns books to the shelves and helps a visitor find a guide to local history. In the children's room, a storyteller shares a short tale with a small group. The library offers more than books. It gives people a calm place to learn, ask questions, and discover an idea they may carry home. The walking trail begins beside a small pond and follows the edge of a wooded hill. Wooden markers point out the turns, so visitors can choose a short loop or a longer climb. Along the path, they may notice birds, fallen leaves, and changes in the light. It is helpful to carry water and leave the trail as clean as it was found. A quiet walk gives people a chance to move, breathe, and notice the world around them. Once a month, neighbours bring broken lamps, loose chair legs, and small machines to a repair cafe. Volunteers look closely at each item and explain what might be wrong. A visitor learns to replace a plug, while another person stitches a torn bag. Some objects cannot be fixed, but the group still shares ideas about safe reuse. The gathering saves useful things from the rubbish bin and helps people learn practical skills from one another. A pleasant trip begins with a realistic plan. Travellers check the route, weather, opening hours, and the time needed to reach each stop. A small bag can hold water, a light jacket, and any tickets or notes. Leaving some free time makes it easier to enjoy an unexpected view or take a rest. Plans are useful guides, not strict rules. The best journeys leave room for curiosity while keeping the important details in order. A helpful neighbour notices when someone nearby could use support. It might mean carrying a parcel upstairs, sharing a tool, or checking in after a storm. Small acts work best when they respect the other person's wishes. A simple question is often enough to begin: is there anything I can do? Over time, these moments build trust between people who share a street. A connected neighbourhood is made through ordinary kindness repeated in everyday life. The community garden sits between several apartment buildings. Residents share the work of watering plants, turning the soil, and keeping the paths clear. Each season brings something new: leafy greens in spring, bright flowers in summer, and herbs that last into autumn. Children learn how seeds grow, while older neighbours trade useful advice. The garden belongs to everyone, so each person can help in a small way. Together, they have turned an unused corner into a welcoming place to pause and talk."
+    },
+    {
+      "id": "timed-test-inscript-hi-30m",
+      "version": 1,
+      "title": "हिंदी इनस्क्रिप्ट — 30 मिनट अभ्यास",
+      "language": "hi",
+      "layouts": [
+        "hi_inscript"
+      ],
+      "difficulty": "intermediate",
+      "testEligible": true,
+      "text": "सुबह का बाज़ार सड़कों के व्यस्त होने से पहले जाग जाता है। दुकानदार अपनी दुकानें खोलते हैं, ताज़े फल सजाते हैं और सामने की जगह साफ़ करते हैं। एक बेकर खिड़की के पास गरम रोटियाँ रखता है, जबकि चाय वाला दिन की पहली चाय बनाता है। पड़ोसी एक दूसरे का हाल पूछते हैं और सब्ज़ियों के दाम देखते हैं। बाज़ार केवल खरीदारी की जगह नहीं है। यहाँ परिचित लोग मिलते हैं, छोटी योजनाएँ बनती हैं और पूरा मोहल्ला साथ में अपने दिन की शुरुआत करता है। घर के कचरे की छँटाई कुछ सरल डिब्बों से शुरू होती है। कागज़ और साफ़ गत्ता सूखा रखा जा सकता है, जबकि स्थानीय नियमों के अनुसार काँच और धातु अलग जमा होते हैं। भोजन के बचे हिस्सों से खाद बनाई जा सकती है। सामान अलग रखने से पहले अपने क्षेत्र के नियम देखना अच्छा है। घर के सभी लोगों को तरीका पता हो तो यह आदत आसान रहती है। सही छँटाई कचरा घटाती है और उपयोगी वस्तुओं को दोबारा काम में लाती है। नया कौशल एक ही दिन में नहीं सीखा जाता। शुरुआत में कदम अनजान लगते हैं और छोटी गलतियाँ परेशान कर सकती हैं। साफ़ लक्ष्य सीखने वाले को एक समय में एक हिस्से पर ध्यान देने में मदद करता है। नियमित अभ्यास काम को सहज बनाता है और सही सुझाव अगला कदम दिखाते हैं। रोज़ की प्रगति धीमी लग सकती है, पर कुछ सप्ताह बाद बदलाव साफ़ दिखता है। धैर्य और जिज्ञासा अभ्यास को बेहतर बनाते हैं। शहर की बस रेलवे स्टेशन को स्कूलों, दफ़्तरों और घरों से जोड़ती है। हर पड़ाव पर यात्री चढ़ने और उतरने वालों के लिए जगह बनाते हैं। चालक परिचित रास्ते पर चलता है और सड़क तथा यातायात पर ध्यान रखता है। साफ़ संकेत नए यात्रियों को सही जगह बताते हैं। बस समय पर आए तो लोग अपने दिन की योजना भरोसे से बना सकते हैं। सार्वजनिक यात्रा तब बेहतर होती है जब लोग जगह बाँटते हैं और धैर्य रखते हैं। छोटी दुकान तब अच्छी चलती है जब मालिक सामान और रोज़ की बिक्री का साफ़ हिसाब रखता है। दुकान खुलने से पहले अलमारियाँ देखी जाती हैं और काउंटर तैयार होता है। अपनापन भरा स्वागत ग्राहक को सहज करता है और सही जानकारी भरोसा बनाती है। दिन के अंत में मालिक बिक्री और ज़रूरत के सामान का हिसाब लिखता है। योजना हर कठिनाई नहीं हटाती, पर समझदारी से निर्णय लेने में मदद करती है। स्टेशन पर यात्री सूचना पट देखते हैं और अपना प्लेटफ़ॉर्म ढूँढ़ते हैं। रेलगाड़ी धीमी आवाज़ के साथ आती है और दरवाज़े खुलते हैं। खिड़की से शहर पीछे छूटता है और खेत, पुल तथा छोटे गाँव दिखाई देते हैं। कुछ यात्री पढ़ते हैं और कुछ बदलते नज़ारा देखते हैं। सफ़र शांत लगता है जब सबको आसपास देखने का समय मिलता है। मंज़िल तक पहुँचने से पहले रास्ते के कई स्थान अपनी छोटी कहानी दिखा चुके होते हैं। सप्ताहांत में परिवार ऐसा भोजन चुनता है जिसे सब मिलकर बना सकें। कोई सब्ज़ियाँ धोता है, कोई चावल नापता है और कोई मेज़ सजाता है। वे विधि का पालन करते हैं और अपने पसंदीदा स्वाद भी जोड़ते हैं। भोजन पकते समय रसोई में बातें होती रहती हैं। खाना तैयार होने पर सब साथ बैठते हैं। सबसे अच्छी बात केवल स्वाद नहीं, बल्कि मिलकर काम करने का समय है। साफ़ रात में तेज़ रोशनी से दूर जाने पर कई तारे दिखाई देते हैं। दिनों के साथ चाँद का आकार बदलता है और कोई ग्रह स्थिर रोशनी जैसा दिख सकता है। आकाश का सरल नक्शा नए दर्शक को कुछ तारों के समूह पहचानने में मदद करता है। शुरुआत के लिए विशेष उपकरण ज़रूरी नहीं हैं। आकाश को ध्यान से देखना दूरी, गति और हमारे संसार से आगे फैले अंतरिक्ष के बारे में सवाल जगाता है। संतुलित दिनचर्या व्यस्त दिन को सँभालना आसान बना सकती है। कई लोग पानी पीकर, खिड़की खोलकर और ज़रूरी काम चुनकर दिन शुरू करते हैं। छोटे विराम मन को फिर से ध्यान लगाने में मदद करते हैं। सादा भोजन और थोड़ी सैर दोपहर में ऊर्जा लौटाते हैं। उद्देश्य हर मिनट भर देना नहीं है। उपयोगी काम, आराम और अपने लोगों के लिए समय रखना भी ज़रूरी है। सार्वजनिक पुस्तकालय सूर्योदय के बाद खुलता है। कुछ पाठक शांत मेज़ चुनते हैं और विद्यार्थी अपने नोट्स लेकर बैठते हैं। पुस्तकालय कर्मचारी किताबें सही जगह रखते हैं और एक पाठक को स्थानीय इतिहास की पुस्तक ढूँढ़ने में मदद करते हैं। बच्चों के कमरे में कहानी सुनाने वाला एक छोटा किस्सा सुनाता है। पुस्तकालय केवल किताबें नहीं देता। यह सीखने, सवाल पूछने और नया विचार खोजने की शांत जगह भी है। सैर की पगडंडी छोटे तालाब के पास से शुरू होकर पहाड़ी के किनारे जाती है। लकड़ी के संकेत मोड़ बताते हैं, इसलिए लोग छोटा या लंबा रास्ता चुन सकते हैं। चलते समय पक्षी, गिरे पत्ते और रोशनी के बदलते रंग दिखाई देते हैं। पानी साथ रखना और रास्ता साफ़ छोड़ना अच्छा रहता है। शांत सैर लोगों को चलने, साँस लेने और आसपास की दुनिया देखने का अवसर देती है। हर महीने पड़ोसी खराब दीपक, ढीली कुर्सी और छोटे उपकरण मरम्मत बैठक में लाते हैं। स्वयंसेवक सामान देखकर समस्या समझाते हैं। कोई तार का प्लग बदलना सीखता है और कोई फटा थैला सिलता है। कुछ चीज़ें ठीक नहीं हो पातीं, फिर भी समूह उन्हें दोबारा उपयोग करने के उपाय बताता है। यह बैठक उपयोगी सामान को कूड़े से बचाती है और लोगों को काम के कौशल सिखाती है। अच्छी यात्रा एक सही योजना से शुरू होती है। यात्री रास्ता, मौसम, खुलने का समय और हर जगह तक पहुँचने की अवधि देखते हैं। छोटे बैग में पानी, हल्की जैकेट और टिकट रखे जा सकते हैं। थोड़ा खाली समय रहने से नया नज़ारा देखने या आराम करने का अवसर मिलता है। योजना मददगार मार्गदर्शक है, कठोर नियम नहीं। अच्छी यात्रा ज़रूरी बातों के साथ जिज्ञासा के लिए भी जगह रखती है।"
+    },
+    {
+      "id": "timed-test-remington-hi-30m",
+      "version": 1,
+      "title": "हिंदी रेमिंगटन — 30 मिनट अभ्यास",
+      "language": "hi",
+      "layouts": [
+        "hi_remington"
+      ],
+      "difficulty": "expert",
+      "testEligible": true,
+      "text": "साल 2026 में सुबह किसान नगर में काम करता है, फिर बाद में किसान पुस्तक पढ़ता है। सुबह किसान नदी तक पानी पीता है, फिर बाद में किसान संगीत सुनता है। सुबह किसान परिवार के पास गीत गाता है, फिर बाद में किसान नगर जाता है। सुबह किसान समय पर पुस्तक पढ़ता है, फिर बाद में किसान नदी तक जाता है। सुबह किसान सुबह नगर में संगीत सुनता है, फिर बाद में किसान समय पर काम करता है। सुबह किसान नीले सागर पर नगर जाता है, फिर बाद में किसान परिवार से मिलता है। सुबह किसान साफ नगर में नदी तक जाता है, फिर बाद में किसान फल लाता है। सुबह किसान जल के पास समय पर काम करता है, फिर बाद में किसान काम करता है। सुबह किसान नगर में परिवार से मिलता है, फिर बाद में किसान पानी पीता है। सुबह किसान नदी तक फल लाता है, फिर बाद में किसान गीत गाता है। सुबह बालक समय पर काम करता है, फिर बाद में बालक संगीत सुनता है। सुबह बालक सुबह नगर में पानी पीता है, फिर बाद में बालक नगर जाता है। सुबह बालक नीले सागर पर गीत गाता है, फिर बाद में बालक नदी तक जाता है। सुबह बालक साफ नगर में पुस्तक पढ़ता है, फिर बाद में बालक समय पर काम करता है। सुबह बालक जल के पास संगीत सुनता है, फिर बाद में बालक परिवार से मिलता है। सुबह बालक नगर में नगर जाता है, फिर बाद में बालक फल लाता है। सुबह बालक नदी तक नदी तक जाता है, फिर बाद में बालक काम करता है। सुबह बालक परिवार के पास समय पर काम करता है, फिर बाद में बालक पानी पीता है। सुबह बालक समय पर परिवार से मिलता है, फिर बाद में बालक गीत गाता है। सुबह बालक सुबह नगर में फल लाता है, फिर बाद में बालक पुस्तक पढ़ता है। सुबह पिता साफ नगर में काम करता है, फिर बाद में पिता नगर जाता है। सुबह पिता जल के पास पानी पीता है, फिर बाद में पिता नदी तक जाता है। सुबह पिता नगर में गीत गाता है, फिर बाद में पिता समय पर काम करता है। सुबह पिता नदी तक पुस्तक पढ़ता है, फिर बाद में पिता परिवार से मिलता है। सुबह पिता परिवार के पास संगीत सुनता है, फिर बाद में पिता फल लाता है। सुबह पिता समय पर नगर जाता है, फिर बाद में पिता काम करता है। सुबह पिता सुबह नगर में नदी तक जाता है, फिर बाद में पिता पानी पीता है। सुबह पिता नीले सागर पर समय पर काम करता है, फिर बाद में पिता गीत गाता है। सुबह पिता साफ नगर में परिवार से मिलता है, फिर बाद में पिता पुस्तक पढ़ता है। सुबह पिता जल के पास फल लाता है, फिर बाद में पिता संगीत सुनता है। सुबह कवि नदी तक काम करता है, फिर बाद में कवि नदी तक जाता है। सुबह कवि परिवार के पास पानी पीता है, फिर बाद में कवि समय पर काम करता है। सुबह कवि समय पर गीत गाता है, फिर बाद में कवि परिवार से मिलता है। सुबह कवि सुबह नगर में पुस्तक पढ़ता है, फिर बाद में कवि फल लाता है। सुबह कवि नीले सागर पर संगीत सुनता है, फिर बाद में कवि काम करता है। सुबह कवि साफ नगर में नगर जाता है, फिर बाद में कवि पानी पीता है। सुबह कवि जल के पास नदी तक जाता है, फिर बाद में कवि गीत गाता है। सुबह कवि नगर में समय पर काम करता है, फिर बाद में कवि पुस्तक पढ़ता है। सुबह कवि नदी तक परिवार से मिलता है, फिर बाद में कवि संगीत सुनता है। सुबह कवि परिवार के पास फल लाता है, फिर बाद में कवि नगर जाता है। सुबह माली सुबह नगर में काम करता है, फिर बाद में माली समय पर काम करता है। सुबह माली नीले सागर पर पानी पीता है, फिर बाद में माली परिवार से मिलता है। सुबह माली साफ नगर में गीत गाता है, फिर बाद में माली फल लाता है। सुबह माली जल के पास पुस्तक पढ़ता है, फिर बाद में माली काम करता है। सुबह माली नगर में संगीत सुनता है, फिर बाद में माली पानी पीता है। सुबह माली नदी तक नगर जाता है, फिर बाद में माली गीत गाता है। सुबह माली परिवार के पास नदी तक जाता है, फिर बाद में माली पुस्तक पढ़ता है। सुबह माली समय पर समय पर काम करता है, फिर बाद में माली संगीत सुनता है। सुबह माली सुबह नगर में परिवार से मिलता है, फिर बाद में माली नगर जाता है। सुबह माली नीले सागर पर फल लाता है, फिर बाद में माली नदी तक जाता है। सुबह साथी जल के पास काम करता है, फिर बाद में साथी परिवार से मिलता है। सुबह साथी नगर में पानी पीता है, फिर बाद में साथी फल लाता है। सुबह साथी नदी तक गीत गाता है, फिर बाद में साथी काम करता है। सुबह साथी परिवार के पास पुस्तक पढ़ता है, फिर बाद में साथी पानी पीता है। सुबह साथी समय पर संगीत सुनता है, फिर बाद में साथी गीत गाता है। सुबह साथी सुबह नगर में नगर जाता है, फिर बाद में साथी पुस्तक पढ़ता है। सुबह साथी नीले सागर पर नदी तक जाता है, फिर बाद में साथी संगीत सुनता है। सुबह साथी साफ नगर में समय पर काम करता है, फिर बाद में साथी नगर जाता है। सुबह साथी जल के पास परिवार से मिलता है, फिर बाद में साथी नदी तक जाता है। सुबह साथी नगर में फल लाता है, फिर बाद में साथी समय पर काम करता है।"
+    }
+  ]
+}
