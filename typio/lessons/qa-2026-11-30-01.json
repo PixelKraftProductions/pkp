@@ -1,0 +1,3768 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "qa-2026-11-30-01",
+  "courses": [
+    {
+      "courseId": "english_everyday",
+      "level": "beginner",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["a", "s", "d", "f"],
+          "target": "a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f a s d f"
+        }
+      ]
+    },
+    {
+      "courseId": "english_everyday",
+      "level": "intermediate",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "s", "S", ",", "."],
+          "target": "A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s. A s, A s."
+        }
+      ]
+    },
+    {
+      "courseId": "english_everyday",
+      "level": "advanced",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["a", "A", "1", "!", "?", "$"],
+          "target": "A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A! A1! a? $1 A!"
+        }
+      ]
+    },
+    {
+      "courseId": "hindi_inscript",
+      "level": "beginner",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 57,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 58,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 59,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 60,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 61,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 62,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 63,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 64,
+          "kind": "mix",
+          "focusKeys": ["ि", "र"],
+          "target": "ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र ि र"
+        },
+        {
+          "number": 65,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 66,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 67,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 68,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 69,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 70,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        }
+      ]
+    },
+    {
+      "courseId": "hindi_inscript",
+      "level": "intermediate",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 57,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 58,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 59,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 60,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 61,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 62,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 63,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 64,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "ा", "?"],
+          "target": "ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ? ि र क े ा ?"
+        },
+        {
+          "number": 65,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 66,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 67,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 68,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 69,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 70,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        }
+      ]
+    },
+    {
+      "courseId": "hindi_inscript",
+      "level": "advanced",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 57,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 58,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 59,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 60,
+          "kind": "fluency",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 61,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 62,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 63,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 64,
+          "kind": "mix",
+          "focusKeys": ["ि", "र", "क", "े", "१", "२", "।", "?"],
+          "target": "ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ? ि र क े १ २ । ?"
+        },
+        {
+          "number": 65,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 66,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 67,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 68,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 69,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 70,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        }
+      ]
+    },
+    {
+      "courseId": "hindi_remington",
+      "level": "beginner",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 57,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 58,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 59,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 60,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 61,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 62,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 63,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 64,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 65,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 66,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 67,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 68,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 69,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 70,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 71,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 72,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 73,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 74,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि"],
+          "target": "ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क ि र क"
+        },
+        {
+          "number": 75,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 76,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 77,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 78,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 79,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 80,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        }
+      ]
+    },
+    {
+      "courseId": "hindi_remington",
+      "level": "intermediate",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 57,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 58,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 59,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 60,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 61,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 62,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 63,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 64,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 65,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 66,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 67,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 68,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 69,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 70,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 71,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 72,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 73,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 74,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "त्", "ः"],
+          "target": "ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः ि र क त् ः"
+        },
+        {
+          "number": 75,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 76,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 77,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 78,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 79,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 80,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        }
+      ]
+    },
+    {
+      "courseId": "hindi_remington",
+      "level": "advanced",
+      "lessons": [
+        {
+          "number": 1,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 2,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 3,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 4,
+          "kind": "focus",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 5,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 6,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 7,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 8,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 9,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 10,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 11,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 12,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 13,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 14,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 15,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 16,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 17,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 18,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 19,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 20,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 21,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 22,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 23,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 24,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 25,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 26,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 27,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 28,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 29,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 30,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 31,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 32,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 33,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 34,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 35,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 36,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 37,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 38,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 39,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 40,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 41,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 42,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 43,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 44,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 45,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 46,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 47,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 48,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 49,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 50,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 51,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 52,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 53,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 54,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 55,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 56,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 57,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 58,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 59,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 60,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 61,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 62,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 63,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 64,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 65,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 66,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 67,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 68,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 69,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 70,
+          "kind": "fluency",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 71,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 72,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 73,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 74,
+          "kind": "mix",
+          "focusKeys": ["क", "र", "ि", "।", "1", "ः"],
+          "target": "ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः ि र क । 1 ः"
+        },
+        {
+          "number": 75,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 76,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 77,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 78,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 79,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        },
+        {
+          "number": 80,
+          "kind": "paragraph",
+          "focusKeys": [],
+          "target": "यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें। यह हिंदी पाठ गिटहब अपडेट जाँचने के लिए अस्थायी अभ्यास है। शब्दों के बीच की जगह और हिंदी अक्षरों को ध्यान से टाइप करें।"
+        }
+      ]
+    }
+  ]
+}
