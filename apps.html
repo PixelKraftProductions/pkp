@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111117" />
+    <meta
+      name="description"
+      content="Explore thoughtful apps from Pixel Kraft Productions, from useful everyday tools to playful ways to unwind."
+    />
+    <meta property="og:title" content="Our apps — Pixel Kraft Productions" />
+    <meta
+      property="og:description"
+      content="A growing collection of thoughtful apps, made pixel by pixel."
+    />
+    <meta property="og:type" content="website" />
+    <title>Our apps — Pixel Kraft Productions</title>
+    <link rel="icon" type="image/svg+xml" href="./PKP_Logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./projects.js" defer></script>
+    <script src="./script.js" defer></script>
+  </head>
+  <body class="apps-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="./index.html#home" aria-label="Pixel Kraft Productions home">
+          <img src="./PKP_Logo.svg" alt="" width="42" height="42" />
+          <span>pixel kraft <b>productions</b></span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a class="is-current" href="./apps.html" aria-current="page">Our apps</a>
+          <a href="./index.html#studio">The studio</a>
+          <a href="./index.html#approach">How we create</a>
+          <a class="nav-cta" href="./index.html#connect">
+            Let’s connect
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M4 10h12m-5-5 5 5-5 5" />
+            </svg>
+          </a>
+          <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z" />
+            </svg>
+            <span class="theme-label">Light mode</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="apps-hero">
+        <div class="container apps-hero-inner">
+          <div class="apps-hero-copy reveal">
+            <div class="studio-signature">
+              <img src="./PKP_Logo.svg" alt="" width="34" height="34" />
+              <span><b>PIXEL KRAFT</b><small>PRODUCTIONS · APP STUDIO</small></span>
+            </div>
+            <p class="eyebrow"><span class="status-dot"></span> A growing collection, made with care</p>
+            <h1>We make apps<br /><span>people keep.</span></h1>
+            <p class="apps-hero-description">
+              Pixel Kraft is a small independent app studio from India. We turn everyday friction
+              into useful tools, calm spaces, and playful experiences.
+            </p>
+            <div class="hero-proof">
+              <span><strong>13</strong> apps in the studio</span><i></i><span><strong>01</strong> simple idea at a time</span>
+            </div>
+            <a class="button button-primary" href="#app-collection">
+              Explore the collection
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 10h12m-5-5 5 5-5 5" />
+              </svg>
+            </a>
+          </div>
+          <div class="apps-hero-art" aria-hidden="true">
+            <div class="apps-orbit apps-orbit-one"></div>
+            <div class="apps-orbit apps-orbit-two"></div>
+            <div class="apps-art-glow"></div>
+            <span class="apps-art-tile apps-art-tile-one">✳</span>
+            <span class="apps-art-tile apps-art-tile-two">⌁</span>
+            <span class="apps-art-tile apps-art-tile-three">✦</span>
+            <div class="hero-logo-lockup"><img src="./PKP_Logo.svg" alt="" /><span>PIXEL<br /><b>KRAFT</b></span></div>
+            <span class="apps-art-label">A LITTLE SOMETHING FOR EVERY DAY</span>
+          </div>
+          <a class="apps-scroll-cue" href="#app-collection" aria-label="Scroll to app collection"><span></span></a>
+        </div>
+      </section>
+
+      <section class="apps-collection container" id="app-collection">
+        <div class="apps-section-heading reveal">
+          <div>
+            <p class="eyebrow">The Pixel Kraft collection</p>
+            <h2>Made to be <span>useful, joyful, yours.</span></h2>
+          </div>
+          <p>Every app starts with a simple idea: make one thing feel a little easier, clearer, or more fun.</p>
+        </div>
+
+        <div class="apps-toolbar reveal" aria-label="Filter apps">
+          <div class="apps-filters" role="group" aria-label="App categories">
+            <button class="filter-chip is-active" type="button" data-filter="all">All apps</button>
+            <button class="filter-chip" type="button" data-filter="tools">Useful tools</button>
+            <button class="filter-chip" type="button" data-filter="life">Everyday life</button>
+            <button class="filter-chip" type="button" data-filter="play">Play &amp; create</button>
+          </div>
+          <label class="apps-search">
+            <span class="sr-only">Search apps</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+            <input type="search" placeholder="Search the collection" data-app-search />
+          </label>
+          <span class="apps-result-count" aria-live="polite"><strong data-app-count>13</strong> apps</span>
+        </div>
+
+        <div class="apps-array-grid" id="apps-array-grid" aria-live="polite"></div>
+        <div class="apps-grid">
+          <article class="app-card reveal" data-category="tools" data-app-name="PixelShrink">
+            <a class="app-card-main" href="./PixelShrink/" aria-label="Explore PixelShrink">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./PixelShrink/pixelshrink-icon.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">PHOTO TOOLS</span>
+              </div>
+              <h3>PixelShrink</h3>
+              <p>Make image files smaller with practical tools for compressing and resizing, while keeping your workflow simple.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="PixelShrink on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z" />
+                <path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z" />
+                <path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z" />
+                <path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z" />
+              </svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="tools life" data-app-name="Calcio">
+            <a class="app-card-main" href="./calcio/" aria-label="Explore Calcio">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./calcio/APpIcon.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">EVERYDAY CALCULATORS</span>
+              </div>
+              <h3>Calcio</h3>
+              <p>Handy calculators for GST, EMI, fuel, bills, unit conversions, and everyday math—designed with India in mind.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="Calcio on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="life" data-app-name="Galivra">
+            <a class="app-card-main" href="./galivra/" aria-label="Explore Galivra">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./galivra/assets/gallery.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">PHOTO GALLERY</span>
+              </div>
+              <h3>Galivra</h3>
+              <p>A calm, private Android gallery for browsing, organizing, and revisiting the photos and videos that matter.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="Galivra on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="life" data-app-name="GharLog">
+            <a class="app-card-main" href="./gharlog/" aria-label="Explore GharLog">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./gharlog/assets/gharlog-mark.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">HOME ORGANIZATION</span>
+              </div>
+              <h3>GharLog</h3>
+              <p>A home record book for keeping track of rooms, belongings, warranties, repairs, and the details of home life.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="GharLog on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="tools life" data-app-name="MoneyFlow">
+            <a class="app-card-main" href="./moneyflow/" aria-label="Explore MoneyFlow">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./moneyflow/assets/icon.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">MONEY &amp; BUDGETING</span>
+              </div>
+              <h3>MoneyFlow</h3>
+              <p>A clearer view of everyday spending, budgets, and savings goals—built to make money habits feel more manageable.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="MoneyFlow on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="tools" data-app-name="PDF Toolbox">
+            <a class="app-card-main" href="./pdftoolbox/" aria-label="Explore PDF Toolbox">
+              <div class="app-card-top">
+                <span class="app-card-icon app-icon-fallback pdf-icon" aria-hidden="true"><span>PDF</span><svg viewBox="0 0 36 36"><path d="M11 5h10l6 6v20H11zM21 5v7h6M14 20h10M14 24h8"/></svg></span>
+                <span class="app-card-category">DOCUMENT TOOLS</span>
+              </div>
+              <h3>PDF Toolbox</h3>
+              <p>Everyday PDF tools to merge, split, compress, convert, and organize documents with a simple, private workflow.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="PDF Toolbox on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="play" data-app-name="PuzHub">
+            <a class="app-card-main" href="./puzhub/" aria-label="Explore PuzHub">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./puzhub/assets/puzhub-logo.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">PUZZLES &amp; GAMES</span>
+              </div>
+              <h3>PuzHub</h3>
+              <p>A playful collection of daily puzzles, from number and picture slides to memory matching, blocks, and Sudoku.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="PuzHub on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="tools" data-app-name="QRScan">
+            <a class="app-card-main" href="./qrscan/" aria-label="Explore QRScan">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./qrscan/QRScanIconLightAppLogo.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">QR &amp; BARCODE</span>
+              </div>
+              <h3>QRScan</h3>
+              <p>Scan and create QR codes and barcodes with a fast, private utility designed to keep everyday tasks moving.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="QRScan on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="life" data-app-name="Rakhlo">
+            <a class="app-card-main" href="./rakhlo/" aria-label="Explore Rakhlo">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./rakhlo/assets/brand/rakhlo-app-icon.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">HOME ORGANIZATION</span>
+              </div>
+              <h3>Rakhlo</h3>
+              <p>Remember where household things are kept with searchable items, nested places, and optional photos.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="Rakhlo on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="play" data-app-name="Snakesss">
+            <a class="app-card-main" href="./snakesss/" aria-label="Explore Snakesss">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./snakesss/assets/Snakesss%20Android%20App%20Icon.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">CASUAL GAMES</span>
+              </div>
+              <h3>Snakesss</h3>
+              <p>A cozy offline snake adventure with 100 levels, cheerful artwork, and controls that suit your play style.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="Snakesss on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="tools" data-app-name="TYPiO">
+            <a class="app-card-main" href="./typio/" aria-label="Explore TYPiO">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./typio/typio-icon-svg-plum-rose-square.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">TYPING PRACTICE</span>
+              </div>
+              <h3>TYPiO</h3>
+              <p>A typing coach for physical keyboards, with guided practice and lessons for English and Hindi layouts.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="TYPiO on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="tools" data-app-name="VaultNest">
+            <a class="app-card-main" href="./vaultnest/" aria-label="Explore VaultNest">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./vaultnest/assets/brand/vaultnest-app-icon.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">PRIVACY &amp; SECURITY</span>
+              </div>
+              <h3>VaultNest</h3>
+              <p>An offline-first home for passwords and private notes, designed to keep your digital essentials close.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="VaultNest on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="app-card reveal" data-category="tools" data-app-name="WiFiles">
+            <a class="app-card-main" href="./wifiles/" aria-label="Explore WiFiles">
+              <div class="app-card-top">
+                <img class="app-card-icon" src="./wifiles/assets/brand.svg" alt="" width="76" height="76" />
+                <span class="app-card-category">FILE TRANSFER</span>
+              </div>
+              <h3>WiFiles</h3>
+              <p>Move files between Android, Mac, and Windows devices on your local network—without handing them to the cloud.</p>
+              <span class="app-website-link">Explore the app <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="app-store-link" href="https://play.google.com/store/apps/details?id=REPLACE_WITH_PACKAGE_ID" target="_blank" rel="noopener noreferrer" aria-label="WiFiles on Google Play">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.3 2.8 14.8 12 3.3 21.2c-.4-.3-.6-.8-.6-1.4V4.2c0-.6.2-1.1.6-1.4Z"/><path fill="#4285f4" d="m3.3 2.8 13.2 7.8-3.1 1.4-10.1-9.2Z"/><path fill="#fbbc04" d="m3.3 21.2 13.2-7.8-3.1-1.4-10.1 9.2Z"/><path fill="#ea4335" d="m16.5 10.6 3.8 2.2c1 .6 1 1.8 0 2.4l-3.8 2.2-3.1-5.3 3.1-1.5Z"/></svg>
+              <span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="apps-closing">
+        <div class="container apps-closing-inner reveal">
+          <p class="eyebrow">Thoughtful by nature</p>
+          <h2>Built for the little things<br /><span>that make a big difference.</span></h2>
+          <a class="button button-primary" href="./index.html#connect">
+            Get to know the studio
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M4 10h12m-5-5 5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="./index.html#home" aria-label="Pixel Kraft Productions home">
+          <img src="./PKP_Logo.svg" alt="" width="38" height="38" />
+          <span>pixel kraft <b>productions</b></span>
+        </a>
+        <p>Good ideas, made with care. <span aria-hidden="true">✳</span></p>
+        <a class="back-to-top" href="#main">Back to top ↑</a>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> Pixel Kraft Productions. All rights reserved.</span>
+        <span>Made pixel by pixel kraft productions <span class="footer-heart">♥</span></span>
+      </div>
+    </footer>
+  </body>
+</html>

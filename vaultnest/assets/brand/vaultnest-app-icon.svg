@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <title>VaultNest app icon</title>
+  <desc>Square, full-bleed app icon with a geometric vault and keyhole mark. No rounded outer corners; platform masks can be applied by Android or iOS.</desc>
+  <defs>
+    <linearGradient id="background" x1="90" y1="60" x2="900" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20383D"/>
+      <stop offset="1" stop-color="#101D22"/>
+    </linearGradient>
+    <linearGradient id="vault" x1="255" y1="220" x2="780" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5BC6AF"/>
+      <stop offset="1" stop-color="#16776F"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="365" y1="340" x2="660" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE6A4"/>
+      <stop offset="1" stop-color="#D49A50"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed square canvas; intentionally no rounded-corner mask. -->
+  <rect width="1024" height="1024" fill="url(#background)"/>
+
+  <!-- Angular vault silhouette. -->
+  <path d="M512 139 749 237 847 474 749 711 512 809 275 711 177 474 275 237 512 139Z" fill="#0C171B" fill-opacity=".32"/>
+  <path d="M512 119 749 217 847 454 749 691 512 789 275 691 177 454 275 217 512 119Z" fill="url(#vault)"/>
+  <path d="M512 160 720 246 806 454 720 662 512 748 304 662 218 454 304 246 512 160Z" stroke="#C7FFF0" stroke-opacity=".58" stroke-width="10"/>
+
+  <!-- Mechanical door ring and radial markers. -->
+  <circle cx="512" cy="454" r="194" fill="#145D59" fill-opacity=".4" stroke="url(#metal)" stroke-width="24"/>
+  <circle cx="512" cy="454" r="151" stroke="#D8FFF2" stroke-opacity=".68" stroke-width="8"/>
+  <path d="M512 242v35M512 631v35M300 454h35M689 454h35M362 304l25 25M637 579l25 25M662 304l-25 25M387 579l-25 25" stroke="#F7D991" stroke-width="13" stroke-linecap="square"/>
+
+  <!-- Keyhole at the center of the dial. -->
+  <circle cx="512" cy="419" r="43" fill="url(#metal)"/>
+  <path d="M476 455h72l25 131H451l25-131Z" fill="url(#metal)"/>
+  <path d="M499 477h26l10 78h-46l10-78Z" fill="#8E6030"/>
+
+  <!-- Small glint marks balance the silhouette without softening its edges. -->
+  <path d="M300 805v48M276 829h48M746 119v40M726 139h40" stroke="#F4D487" stroke-width="10" stroke-linecap="square"/>
+</svg>

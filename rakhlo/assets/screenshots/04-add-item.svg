@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none">
+  <title>Rakhlo Google Play listing screenshot — Add an Item</title>
+  <desc>Add item form with item name, optional photo, category, location, optional note, and save action. Editable SVG concept screenshot with a mobile frame. Pixel Kraft Productions.</desc>
+  <defs>
+    <linearGradient id="listingBackground" x1="30" y1="0" x2="1010" y2="1920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EC" />
+      <stop offset="1" stop-color="#F0E2CE" />
+    </linearGradient>
+    <radialGradient id="listingGlow" cx="0" cy="0" r="1" gradientTransform="matrix(540 0 0 620 540 720)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6C987" stop-opacity=".3" />
+      <stop offset="1" stop-color="#F6C987" stop-opacity="0" />
+    </radialGradient>
+    <filter id="frameShadow" x="130" y="235" width="820" height="1580" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="22" />
+      <feOffset dy="24" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".19" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="addLight" x1="155" y1="145" x2="515" y2="975" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9EF" />
+      <stop offset="1" stop-color="#F2E6D5" />
+    </linearGradient>
+    <linearGradient id="addDark" x1="605" y1="145" x2="965" y2="975" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#202621" />
+      <stop offset="1" stop-color="#111713" />
+    </linearGradient>
+    <linearGradient id="addGold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFC86B" />
+      <stop offset="1" stop-color="#E99140" />
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#listingBackground)" />
+  <ellipse cx="540" cy="815" rx="520" ry="610" fill="url(#listingGlow)" />
+  <circle cx="92" cy="552" r="5" fill="#E6B16B" opacity=".65" />
+  <circle cx="982" cy="710" r="7" fill="#7B9B7C" opacity=".6" />
+  <path d="M78 635c45-26 75-26 112 0M890 532c38-23 66-23 102 0" stroke="#D9B88B" stroke-width="3" stroke-linecap="round" opacity=".55" />
+  <text x="540" y="88" text-anchor="middle" fill="#52614E" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="4">RAKHLO</text>
+  <text x="540" y="177" text-anchor="middle" fill="#303A31" font-family="Georgia,serif" font-size="56" font-weight="700">Add a thing.</text>
+  <text x="540" y="224" text-anchor="middle" fill="#70776D" font-family="Inter,Arial,sans-serif" font-size="25">Name it, choose a place, add an optional photo.</text>
+  <rect x="218" y="292" width="644" height="1482" rx="78" fill="#574236" opacity=".22" filter="url(#frameShadow)" />
+  <g id="light-add-item" transform="translate(-57 42) scale(1.78)">
+    <rect x="155" y="145" width="360" height="830" rx="42" fill="#242722" />
+    <rect x="165" y="155" width="340" height="810" rx="34" fill="url(#addLight)" />
+    <rect x="285" y="165" width="100" height="23" rx="12" fill="#242722" />
+    <text x="188" y="207" fill="#41483E" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">9:41</text>
+    <g transform="translate(438 193)" stroke="#41483E" stroke-width="2">
+      <path d="M0 9h4M7 6h4M14 3h4" />
+      <rect x="24" y="1" width="22" height="12" rx="3" fill="none" />
+      <path d="M47 5v4" />
+    </g>
+    <path d="M201 240h-12l6-6m-6 6 6 6" stroke="#5D695D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="219" y="245" fill="#303A31" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="750">Add a thing</text>
+    <text x="190" y="276" fill="#7B8277" font-family="Inter,Arial,sans-serif" font-size="11">A name and a place are a great start.</text>
+    <text x="190" y="313" fill="#576054" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">ITEM NAME <tspan fill="#B85D48">*</tspan>
+    </text>
+    <rect x="190" y="325" width="290" height="49" rx="15" fill="#FFFDF9" stroke="#C18B45" stroke-width="1.5" />
+    <text x="207" y="355" fill="#394238" font-family="Inter,Arial,sans-serif" font-size="14">Passport</text>
+    <rect x="264" y="340" width="2" height="20" rx="1" fill="#C18B45" />
+    <text x="463" y="355" fill="#999B91" font-family="Inter,Arial,sans-serif" font-size="9">8/80</text>
+    <text x="190" y="405" fill="#576054" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">PHOTO <tspan fill="#94968C" font-weight="500">· OPTIONAL</tspan>
+    </text>
+    <rect x="190" y="417" width="84" height="76" rx="15" fill="#F4E6D4" stroke="#E3D4C0" />
+    <circle cx="232" cy="442" r="10" fill="#E8B765" />
+    <path d="m199 479 20-21 15 14 14-16 18 23h-67Z" fill="#92A98A" />
+    <circle cx="255" cy="434" r="11" fill="#FFF9EB" />
+    <path d="M255 429v10m-5-5h10" stroke="#7E7159" stroke-width="1.5" stroke-linecap="round" />
+    <rect x="284" y="417" width="84" height="76" rx="15" fill="#FBF7EF" stroke="#DDD4C7" stroke-dasharray="4 4" />
+    <circle cx="326" cy="445" r="11" stroke="#8D927F" stroke-width="1.8" />
+    <path d="M326 439v12m-6-6h12" stroke="#8D927F" stroke-width="1.8" stroke-linecap="round" />
+    <text x="306" y="475" fill="#747A6E" font-family="Inter,Arial,sans-serif" font-size="9">Add photo</text>
+    <text x="190" y="523" fill="#576054" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">CATEGORY <tspan fill="#94968C" font-weight="500">· OPTIONAL</tspan>
+    </text>
+    <rect x="190" y="535" width="290" height="47" rx="15" fill="#FFFDF9" stroke="#E7DDCD" />
+    <circle cx="212" cy="558" r="10" fill="#F2E3CD" />
+    <path d="M208 554h8v9h-8zM210 552h4" stroke="#876B4A" stroke-width="1.3" />
+    <text x="232" y="562" fill="#4D564B" font-family="Inter,Arial,sans-serif" font-size="12">Documents</text>
+    <path d="m457 554 4 4-4 4" stroke="#8C9186" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="190" y="612" fill="#576054" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">WHERE IS IT? <tspan fill="#B85D48">*</tspan>
+    </text>
+    <rect x="190" y="624" width="290" height="56" rx="16" fill="#FFFDF9" stroke="#E7DDCD" />
+    <circle cx="212" cy="652" r="12" fill="#F0E8D9" />
+    <path d="M207 652v-4l5-4 5 4v4m-8 0v7h6v-7" stroke="#867454" stroke-width="1.4" stroke-linejoin="round" />
+    <text x="234" y="649" fill="#3E493E" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="650">Bedroom › Blue cupboard</text>
+    <text x="234" y="666" fill="#A06D36" font-family="Inter,Arial,sans-serif" font-size="10">› Top shelf</text>
+    <path d="m457 648 4 4-4 4" stroke="#8C9186" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="190" y="715" fill="#576054" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">NOTE <tspan fill="#94968C" font-weight="500">· OPTIONAL</tspan>
+    </text>
+    <rect x="190" y="727" width="290" height="54" rx="15" fill="#FFFDF9" stroke="#E7DDCD" />
+    <text x="207" y="750" fill="#91958B" font-family="Inter,Arial,sans-serif" font-size="11">Anything useful to remember?</text>
+    <text x="207" y="768" fill="#B1B2A9" font-family="Inter,Arial,sans-serif" font-size="9">0/240</text>
+    <text x="190" y="803" fill="#81877B" font-family="Inter,Arial,sans-serif" font-size="9">You can edit these details any time.</text>
+    <rect x="190" y="817" width="290" height="49" rx="17" fill="#35483A" />
+    <text x="304" y="847" fill="#FFF8E9" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Save item</text>
+    <path d="M280 842h13l-2 10h-9l-2-10Zm2-3h9l1 3h-11l1-3Z" stroke="#FFF8E9" stroke-width="1.4" stroke-linejoin="round" />
+    <rect x="165" y="883" width="340" height="82" fill="#FFFCF6" />
+    <path d="M211 909h17M214 909v15h11v-15M212 906h15" stroke="#8A6B43" stroke-width="2" />
+    <text x="202" y="941" fill="#59614F" font-family="Inter,Arial,sans-serif" font-size="9">Home</text>
+    <path d="M287 911h17v13h-17z" stroke="#9C9D93" stroke-width="2" />
+    <text x="282" y="941" fill="#85877F" font-family="Inter,Arial,sans-serif" font-size="9">Places</text>
+    <path d="M370 911c-8-8-16 3 0 14 16-11 8-22 0-14Z" stroke="#9C9D93" stroke-width="2" />
+    <text x="360" y="941" fill="#85877F" font-family="Inter,Arial,sans-serif" font-size="9">Saved</text>
+    <circle cx="446" cy="914" r="8" stroke="#9C9D93" stroke-width="2" />
+    <path d="M432 931c2-8 26-8 28 0" stroke="#9C9D93" stroke-width="2" />
+    <text x="432" y="941" fill="#85877F" font-family="Inter,Arial,sans-serif" font-size="9">You</text>
+  </g>
+  <path d="M405 1832h270" stroke="#D9CBB7" stroke-width="2" />
+  <text x="540" y="1877" text-anchor="middle" fill="#586253" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="650" letter-spacing=".5">Pixel Kraft Productions</text>
+  <text x="540" y="1910" text-anchor="middle" fill="#929185" font-family="Inter,Arial,sans-serif" font-size="13">Rakhlo · Home item finder</text>
+</svg>

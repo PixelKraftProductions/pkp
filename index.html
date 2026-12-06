@@ -29,6 +29,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
+    <script src="./projects.js" defer></script>
     <script src="./script.js" defer></script>
   </head>
   <body>
@@ -51,7 +52,7 @@
           </svg>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="#work">Our apps</a>
+          <a href="./apps.html">Our apps</a>
           <a href="#studio">The studio</a>
           <a href="#approach">How we create</a>
           <a class="nav-cta" href="#connect">
@@ -60,6 +61,16 @@
               <path d="M4 10h12m-5-5 5 5-5 5" />
             </svg>
           </a>
+          <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z" />
+            </svg>
+            <span class="theme-label">Light mode</span>
+          </button>
         </div>
       </nav>
     </header>
@@ -74,8 +85,8 @@
             feel a little more <span>“oh, that’s clever.”</span>
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">
-              Explore what we make
+            <a class="button button-primary" href="./apps.html">
+              Explore our apps
               <svg viewBox="0 0 20 20" aria-hidden="true">
                 <path d="M4 10h12m-5-5 5 5-5 5" />
               </svg>
@@ -127,7 +138,13 @@
         </div>
       </section>
 
-      <section class="section work-section container" id="work">
+      <section class="journey-section" id="work" aria-labelledby="journey-title">
+        <div class="journey-forest" aria-hidden="true"><span class="tree tree-a"></span><span class="tree tree-b"></span><span class="tree tree-c"></span><span class="tree tree-d"></span><span class="tree tree-e"></span><span class="tree tree-f"></span><span class="bush bush-a"></span><span class="bush bush-b"></span><span class="bush bush-c"></span><span class="flower flower-a"></span><span class="flower flower-b"></span><span class="flower flower-c"></span><span class="flower flower-d"></span></div>
+        <div class="container journey-header reveal"><p class="eyebrow"><span class="status-dot"></span> The Pixel Kraft trail</p><h2 id="journey-title">Ideas that take<br /><span>the scenic route.</span></h2><p>Follow the road through every app, experiment, and little detail that makes Pixel Kraft feel like us.</p><span class="journey-scroll">SCROLL TO EXPLORE <b>↓</b></span></div>
+        <div class="journey-road" aria-label="Pixel Kraft Productions projects"><div class="road-gate road-start"><span class="gate-post"></span><div><small>START HERE</small><strong>THE IDEA TRAIL</strong><em>scroll to explore</em></div><span class="gate-post"></span></div><svg class="road-art" viewBox="0 0 1000 2400" preserveAspectRatio="none" aria-hidden="true"><path class="road-shadow" d="M500 0 C430 260 570 430 500 650 S430 990 510 1200 S570 1560 500 1810 S450 2160 500 2400" /><path class="road-stroke" d="M500 0 C430 260 570 430 500 650 S430 990 510 1200 S570 1560 500 1810 S450 2160 500 2400" /><path class="road-dash" d="M500 0 C430 260 570 430 500 650 S430 990 510 1200 S570 1560 500 1810 S450 2160 500 2400" /></svg><div class="container journey-stops" id="journey-stops"></div><div class="road-gate road-end"><div><small>YOU MADE IT</small><strong>MORE TO COME</strong><em>keep following the trail</em></div><span class="gate-post"></span><span class="gate-post"></span></div></div>
+      </section>
+
+      <section class="section work-section container" id="legacy-work">
         <div class="section-heading reveal">
           <div>
             <p class="eyebrow">Made for your everyday</p>
@@ -186,7 +203,7 @@
           More apps are in development.
           <a
             class="app-profile-link"
-            href="https://play.google.com/store/apps/dev?id=4722058817135086535"
+            href="./apps.html"
             target="_blank"
             rel="noreferrer"
           >
@@ -227,7 +244,7 @@
             </div>
             <a
               class="temporary-link"
-              href="https://play.google.com/store/apps/dev?id=4722058817135086535"
+              href="./apps.html"
               target="_blank"
               rel="noreferrer"
             >
@@ -272,6 +289,31 @@
               </svg>
             </a>
           </article>
+        </div>
+      </section>
+
+      <section class="home-app-universe section container" id="all-apps">
+        <div class="universe-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="status-dot"></span> The Pixel Kraft universe</p>
+            <h2>One studio.<br /><span>Many little worlds.</span></h2>
+          </div>
+          <div class="universe-intro"><strong>13</strong><p>apps, tools and playful experiments<br />made for everyday life.</p><a href="./apps.html">See the full collection ↗</a></div>
+        </div>
+        <div class="home-app-mosaic">
+          <a class="home-app-tile tile-feature reveal" href="./qrscan/"><img src="./qrscan/QRScanIconLightAppLogo.svg" alt="" /><span class="tile-kicker">UTILITY · QR &amp; BARCODE</span><h3>QRScan</h3><p>Scan the world. Keep it simple.</p><b>Open app ↗</b></a>
+          <a class="home-app-tile tile-tall reveal" href="./moneyflow/"><img src="./moneyflow/assets/icon.svg" alt="" /><span class="tile-kicker">MONEY · BUDGETING</span><h3>MoneyFlow</h3><p>Feel clear about every rupee.</p><b>Open app ↗</b></a>
+          <a class="home-app-tile tile-pink reveal" href="./typio/"><img src="./typio/typio-icon-svg-plum-rose-square.svg" alt="" /><span class="tile-kicker">LEARNING · TYPING</span><h3>TYPiO</h3><p>Find your typing flow.</p><b>Open app ↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./puzhub/"><img src="./puzhub/assets/puzhub-logo.svg" alt="" /><span><strong>PuzHub</strong><small>Daily brain puzzles</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./vaultnest/"><img src="./vaultnest/assets/brand/vaultnest-app-icon.svg" alt="" /><span><strong>VaultNest</strong><small>Your private place</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./rakhlo/"><img src="./rakhlo/assets/brand/rakhlo-app-icon.svg" alt="" /><span><strong>Rakhlo</strong><small>Home item finder</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./wifiles/"><img src="./wifiles/assets/brand.svg" alt="" /><span><strong>WiFiles</strong><small>Keep files yours</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./galivra/"><img src="./galivra/assets/gallery.svg" alt="" /><span><strong>Galivra</strong><small>Memories, together</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./gharlog/"><img src="./gharlog/assets/gharlog-mark.svg" alt="" /><span><strong>GharLog</strong><small>Home, in good order</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./PixelShrink/"><img src="./PixelShrink/pixelshrink-icon.svg" alt="" /><span><strong>PixelShrink</strong><small>Make every pixel count</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./pdftoolbox/"><span class="mini-fallback">P</span><span><strong>PDF Toolbox</strong><small>Less document drama</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./snakesss/"><img src="./snakesss/assets/Snakesss%20Android%20App%20Icon.svg" alt="" /><span><strong>Snakesss</strong><small>Explore. Grow. Play.</small></span><b>↗</b></a>
+          <a class="home-app-tile tile-mini reveal" href="./calcio/"><img src="./calcio/APpIcon.svg" alt="" /><span><strong>Calcio</strong><small>Everyday math, simple</small></span><b>↗</b></a>
         </div>
       </section>
 

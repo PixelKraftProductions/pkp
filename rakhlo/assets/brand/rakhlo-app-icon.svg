@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>Rakhlo app icon — 512 square</title>
+  <desc>Full-bleed square vector app icon showing a warm home cubby with a keepsake drawer and location pin. No rounded outer corners; platform may apply its own mask.</desc>
+  <defs>
+    <linearGradient id="background" x1="35" y1="22" x2="484" y2="502" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7C681"/>
+      <stop offset=".48" stop-color="#E9875E"/>
+      <stop offset="1" stop-color="#B95148"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="0" cy="0" r="1" gradientTransform="matrix(235 0 0 235 155 126)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF3D3" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#FFF3D3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cabinetSide" x1="130" y1="182" x2="389" y2="425" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4DC"/>
+      <stop offset=".64" stop-color="#F4D7AE"/>
+      <stop offset="1" stop-color="#D8AF86"/>
+    </linearGradient>
+    <linearGradient id="cabinetFront" x1="160" y1="210" x2="362" y2="421" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8E9"/>
+      <stop offset="1" stop-color="#EBD1A9"/>
+    </linearGradient>
+    <linearGradient id="drawer" x1="172" y1="329" x2="339" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#96C99D"/>
+      <stop offset=".55" stop-color="#579E83"/>
+      <stop offset="1" stop-color="#317166"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="344" y1="89" x2="433" y2="221" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5AA889"/>
+      <stop offset="1" stop-color="#28665D"/>
+    </linearGradient>
+    <filter id="cabinetShadow" x="78" y="100" width="359" height="392" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="11"/>
+      <feOffset dy="15"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".27"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="pinShadow" x="317" y="70" width="139" height="185" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="6"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed artwork: no rounded rectangle or inset frame. -->
+  <rect width="512" height="512" fill="url(#background)"/>
+  <circle cx="155" cy="126" r="235" fill="url(#warmGlow)"/>
+  <circle cx="256" cy="256" r="226" stroke="#FFF5E0" stroke-opacity=".17" stroke-width="2"/>
+  <circle cx="256" cy="256" r="207" stroke="#FFF5E0" stroke-opacity=".1" stroke-width="1.5"/>
+  <path d="m91 181 8 20 20 8-20 8-8 20-8-20-20-8 20-8 8-20Z" fill="#FFF0C4" fill-opacity=".88"/>
+  <path d="m419 313 6 15 15 6-15 6-6 15-6-15-15-6 15-6 6-15Z" fill="#FFF0C4" fill-opacity=".72"/>
+  <path d="m128 294 5 12 12 5-12 5-5 12-5-12-12-5 12-5 5-12Z" fill="#FFF1CC" fill-opacity=".7"/>
+  <ellipse cx="251" cy="433" rx="155" ry="23" fill="#693E37" fill-opacity=".2"/>
+
+  <g filter="url(#cabinetShadow)">
+    <!-- Little house-shaped organizer -->
+    <path d="m111 221 132-111 151 111v178c0 12-9 21-21 21H132c-12 0-21-9-21-21V221Z" fill="#B88567"/>
+    <path d="m111 221 132-111 151 111H111Z" fill="#FFF0D0"/>
+    <path d="M130 225h245v169c0 8-6 14-14 14H144c-8 0-14-6-14-14V225Z" fill="url(#cabinetFront)"/>
+    <path d="M147 252h211v17H147z" fill="#D5AD81"/>
+    <path d="M147 313h211v17H147z" fill="#D5AD81"/>
+    <path d="M158 273h189v34H158z" fill="#F8E5C6"/>
+    <path d="M158 334h189v64H158z" fill="#F4DDB8"/>
+    <rect x="172" y="337" width="161" height="79" rx="12" fill="url(#drawer)"/>
+    <path d="M184 347h137v57H184z" stroke="#E8F5E1" stroke-opacity=".58" stroke-width="2"/>
+    <rect x="231" y="367" width="44" height="15" rx="7.5" fill="#F2D9AE"/>
+    <rect x="244" y="373" width="18" height="4" rx="2" fill="#A87050"/>
+    <path d="M143 227h218" stroke="#FFFAEC" stroke-opacity=".83" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#pinShadow)">
+    <path d="M384 96c-31 0-53 23-53 54 0 41 53 94 53 94s53-53 53-94c0-31-22-54-53-54Z" fill="url(#pin)" stroke="#FFF3D8" stroke-width="7"/>
+    <circle cx="384" cy="150" r="23" fill="#FFF0D0"/>
+    <path d="M372 150h24m-12-12v24" stroke="#CD7953" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">GharLog app icon — version 2</title>
+  <desc id="desc">A cheerful little house character stands in front of a maintenance checklist, with a small wrench and sparkling details.</desc>
+  <defs>
+    <linearGradient id="sky" x1="49" y1="24" x2="461" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7FCBB4"/>
+      <stop offset="1" stop-color="#398D7F"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="325" y1="126" x2="434" y2="326" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9E8"/>
+      <stop offset="1" stop-color="#E9D9B7"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="135" y1="205" x2="352" y2="433" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF3D4"/>
+      <stop offset="1" stop-color="#F0D49D"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="97" y1="220" x2="397" y2="313" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F47F62"/>
+      <stop offset="1" stop-color="#D9564E"/>
+    </linearGradient>
+    <linearGradient id="door" x1="210" y1="333" x2="291" y2="442" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#688F68"/>
+      <stop offset="1" stop-color="#3B6C57"/>
+    </linearGradient>
+    <filter id="shadow" x="52" y="62" width="416" height="405" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="13" flood-color="#174F47" flood-opacity=".28"/>
+    </filter>
+    <filter id="smallShadow" x="306" y="113" width="152" height="228" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#174F47" flood-opacity=".23"/>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed artwork; launcher masks are applied by Android. -->
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <circle cx="256" cy="257" r="194" fill="#E9F7DB" fill-opacity=".10"/>
+  <circle cx="256" cy="257" r="160" stroke="#E9F7DB" stroke-opacity=".28" stroke-width="2" stroke-dasharray="2 13"/>
+  <path d="M108 128L114 143L130 145L118 155L121 171L108 163L95 171L98 155L86 145L102 143L108 128Z" fill="#FFE18C"/>
+  <path d="M402 106L407 117L419 118L410 126L412 138L402 132L392 138L394 126L385 118L397 117L402 106Z" fill="#FFE18C"/>
+  <circle cx="88" cy="302" r="5" fill="#FFE18C"/>
+
+  <!-- Maintenance record card behind the house. -->
+  <g filter="url(#smallShadow)" transform="rotate(7 378 229)">
+    <rect x="328" y="129" width="103" height="184" rx="18" fill="url(#paper)"/>
+    <rect x="354" y="116" width="50" height="27" rx="10" fill="#F4B85F"/>
+    <path d="M351 177L359 185L373 169" stroke="#4E8064" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M384 178H411" stroke="#7D9D7B" stroke-width="6" stroke-linecap="round"/>
+    <path d="M351 215L359 223L373 207" stroke="#4E8064" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M384 216H410" stroke="#C9B58F" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="361" cy="254" r="10" fill="#E9DDC2"/>
+    <path d="M384 254H410" stroke="#C9B58F" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <!-- Little home character -->
+    <path d="M133 251L256 146L379 251V400C379 419.33 363.33 435 344 435H168C148.67 435 133 419.33 133 400V251Z" fill="url(#wall)"/>
+    <path d="M104 258L256 128L408 258" stroke="url(#roof)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M342 181V135L373 159V213" fill="#D65C50"/>
+    <path d="M342 181V135L373 159" stroke="#F8A06F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Expressive window eyes -->
+    <ellipse cx="204" cy="294" rx="24" ry="30" fill="#FFFDF4"/>
+    <ellipse cx="307" cy="294" rx="24" ry="30" fill="#FFFDF4"/>
+    <ellipse cx="210" cy="299" rx="11" ry="16" fill="#355F58"/>
+    <ellipse cx="313" cy="299" rx="11" ry="16" fill="#355F58"/>
+    <circle cx="214" cy="293" r="4.5" fill="#FFFFFF"/>
+    <circle cx="317" cy="293" r="4.5" fill="#FFFFFF"/>
+    <ellipse cx="174" cy="336" rx="13" ry="7" fill="#EE9A7A" fill-opacity=".58"/>
+    <ellipse cx="337" cy="336" rx="13" ry="7" fill="#EE9A7A" fill-opacity=".58"/>
+    <path d="M233 345C246 359 266 359 279 345" stroke="#A95847" stroke-width="7" stroke-linecap="round"/>
+    <!-- Door and small garden -->
+    <path d="M214 435V390C214 366.8 232.8 348 256 348C279.2 348 298 366.8 298 390V435H214Z" fill="url(#door)"/>
+    <path d="M270 393C270 385.3 276.3 379 284 379C291.7 379 298 385.3 298 393" stroke="#DDE5C8" stroke-width="4"/>
+    <circle cx="280" cy="408" r="5" fill="#F5CB73"/>
+    <path d="M113 439H398" stroke="#F6E7C7" stroke-opacity=".72" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- A tiny wrench signals care and repairs without clutter. -->
+  <g transform="translate(395 353) rotate(34)" stroke="#FFF6DD" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 16C5 8 5-4 13-12L25 0L36-11C44-3 43 9 35 17C29 23 21 24 15 21L-8 45C-12 49-19 49-23 45C-27 41-27 34-23 30L0 7C3 10 8 13 13 16Z" fill="#F3BB62" stroke="#FFF5D9"/>
+  </g>
+  <path d="M438 391L443 403L456 404L446 412L449 425L438 418L427 425L430 412L420 404L433 403L438 391Z" fill="#FFE18C"/>
+</svg>

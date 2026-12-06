@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-label="welcome hero illustration, light theme">
+<title>Welcome Hero — Light</title>
+<rect x="8" y="8" width="464" height="304" rx="36" fill="#F7F9FE"/>
+<circle cx="88" cy="98" r="52" fill="#4778F5" opacity=".09"/><circle cx="389" cy="226" r="65" fill="#12A89C" opacity=".10"/><path d="M70 247q70-40 140 15" stroke="#8663DF" stroke-width="3" opacity=".25" fill="none"/><circle cx="345" cy="75" r="7" fill="#E9A13C" opacity=".75"/><circle cx="121" cy="208" r="5" fill="#E74B58" opacity=".7"/>
+<ellipse cx="240" cy="271" rx="112" ry="15" fill="#17243B" opacity=".055"/>
+<g transform="translate(-51 20) rotate(-10 240 160)"><rect x="181" y="85" width="118" height="158" rx="17" fill="#FFFFFF" stroke="#DDE6F2" stroke-width="3"/><path d="M269 85v31h30" fill="none" stroke="#DDE6F2" stroke-width="3"/><rect x="201" y="138" width="52" height="11" rx="5" fill="#E74B58" opacity=".92"/><path d="M201 169h77M201 186h63M201 203h71" stroke="#64748B" stroke-width="6" stroke-linecap="round" opacity=".55"/></g><g transform="translate(54 -4) rotate(10 240 160)"><rect x="181" y="85" width="118" height="158" rx="17" fill="#FFFFFF" stroke="#DDE6F2" stroke-width="3"/><path d="M269 85v31h30" fill="none" stroke="#DDE6F2" stroke-width="3"/><rect x="201" y="138" width="52" height="11" rx="5" fill="#E74B58" opacity=".92"/><path d="M201 169h77M201 186h63M201 203h71" stroke="#64748B" stroke-width="6" stroke-linecap="round" opacity=".55"/></g>
+</svg>

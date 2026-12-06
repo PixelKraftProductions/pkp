@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none">
+  <title>Rakhlo Google Play listing screenshot — Home Dashboard</title>
+  <desc>A home dashboard with saved items, search, recent locations, and add action. Editable SVG concept screenshot with a mobile frame. Pixel Kraft Productions.</desc>
+  <defs>
+    <linearGradient id="listingBackground" x1="30" y1="0" x2="1010" y2="1920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EC" />
+      <stop offset="1" stop-color="#F0E2CE" />
+    </linearGradient>
+    <radialGradient id="listingGlow" cx="0" cy="0" r="1" gradientTransform="matrix(540 0 0 620 540 720)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6C987" stop-opacity=".3" />
+      <stop offset="1" stop-color="#F6C987" stop-opacity="0" />
+    </radialGradient>
+    <filter id="frameShadow" x="130" y="235" width="820" height="1580" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="22" />
+      <feOffset dy="24" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".19" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="bgL" x1="0" y1="0" x2="420" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9EF" />
+      <stop offset="1" stop-color="#F4E9D7" />
+    </linearGradient>
+    <linearGradient id="bgD" x1="0" y1="0" x2="420" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#202621" />
+      <stop offset="1" stop-color="#111713" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFC86B" />
+      <stop offset="1" stop-color="#E99140" />
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#CBE9D2" />
+      <stop offset="1" stop-color="#8DBD98" />
+    </linearGradient>
+    <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F5D2B2" />
+      <stop offset="1" stop-color="#D99777" />
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#332719" flood-opacity=".12" />
+    </filter>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#listingBackground)" />
+  <ellipse cx="540" cy="815" rx="520" ry="610" fill="url(#listingGlow)" />
+  <circle cx="92" cy="552" r="5" fill="#E6B16B" opacity=".65" />
+  <circle cx="982" cy="710" r="7" fill="#7B9B7C" opacity=".6" />
+  <path d="M78 635c45-26 75-26 112 0M890 532c38-23 66-23 102 0" stroke="#D9B88B" stroke-width="3" stroke-linecap="round" opacity=".55" />
+  <text x="540" y="88" text-anchor="middle" fill="#52614E" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="4">RAKHLO</text>
+  <text x="540" y="177" text-anchor="middle" fill="#303A31" font-family="Georgia,serif" font-size="56" font-weight="700">Your home, remembered.</text>
+  <text x="540" y="224" text-anchor="middle" fill="#70776D" font-family="Inter,Arial,sans-serif" font-size="25">Save item names, places, and optional photos.</text>
+  <rect x="218" y="292" width="644" height="1482" rx="78" fill="#574236" opacity=".22" filter="url(#frameShadow)" />
+  <g id="light-screen" transform="translate(-57 42) scale(1.78)">
+    <rect x="155" y="145" width="360" height="830" rx="42" fill="#242722" />
+    <rect x="165" y="155" width="340" height="810" rx="34" fill="url(#bgL)" />
+    <rect x="285" y="165" width="100" height="23" rx="12" fill="#242722" />
+    <text x="188" y="207" fill="#41483E" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">9:41</text>
+    <g transform="translate(438 193)" stroke="#41483E" stroke-width="2">
+      <path d="M0 9h4M7 6h4M14 3h4" />
+      <rect x="24" y="1" width="22" height="12" rx="3" fill="none" />
+      <path d="M47 5v4" />
+    </g>
+    <path d="M190 236c0-9 7-16 16-16h25v33h-25c-9 0-16-8-16-17Z" fill="url(#gold)" />
+    <path d="M201 233h18M201 239h18M201 245h13" stroke="#6C4828" stroke-width="2.5" stroke-linecap="round" />
+    <text x="238" y="245" fill="#343B33" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800">rakhlo</text>
+    <circle cx="466" cy="236" r="20" fill="#FFFDF8" stroke="#E7DDCD" />
+    <path d="M466 225v22M455 236h22" stroke="#626D5F" stroke-width="2" stroke-linecap="round" />
+    <text x="190" y="289" fill="#778074" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">YOUR HOME, REMEMBERED</text>
+    <text x="190" y="326" fill="#29352D" font-family="Georgia,serif" font-size="29" font-weight="700">Find it right away.</text>
+    <rect x="190" y="348" width="290" height="48" rx="16" fill="#FFFDF9" stroke="#E9DFD0" />
+    <circle cx="211" cy="369" r="7" stroke="#81887D" stroke-width="2" />
+    <path d="m216 374 5 5" stroke="#81887D" stroke-width="2" stroke-linecap="round" />
+    <text x="231" y="374" fill="#8D9188" font-family="Inter,Arial,sans-serif" font-size="13">Search your things</text>
+    <path d="M459 365h9M463.5 360.5v9" stroke="#C18B45" stroke-width="2" stroke-linecap="round" />
+    <text x="190" y="432" fill="#303A31" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="750">Recently added</text>
+    <text x="430" y="431" fill="#A06D36" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">See all</text>
+    <g filter="url(#shadow)">
+      <rect x="190" y="451" width="290" height="112" rx="20" fill="#FFFEFB" />
+    </g>
+    <rect x="202" y="463" width="88" height="88" rx="16" fill="url(#mint)" />
+    <rect x="225" y="484" width="43" height="46" rx="5" fill="#F3E5C9" stroke="#9A7042" stroke-width="2" />
+    <path d="M225 495h43M231 488v7M262 488v7" stroke="#9A7042" stroke-width="2" />
+    <circle cx="246" cy="515" r="2.5" fill="#9A7042" />
+    <text x="302" y="485" fill="#303A31" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">Passport</text>
+    <text x="302" y="505" fill="#767D73" font-family="Inter,Arial,sans-serif" font-size="10">Bedroom · Blue cupboard</text>
+    <text x="302" y="523" fill="#767D73" font-family="Inter,Arial,sans-serif" font-size="10">Top shelf</text>
+    <circle cx="455" cy="478" r="12" fill="#FFF5E6" />
+    <path d="m455 471 2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7Z" fill="#D49446" />
+    <g filter="url(#shadow)">
+      <rect x="190" y="574" width="290" height="112" rx="20" fill="#FFFEFB" />
+    </g>
+    <rect x="202" y="586" width="88" height="88" rx="16" fill="url(#rose)" />
+    <rect x="220" y="607" width="51" height="40" rx="8" fill="#6A7356" />
+    <path d="M228 606v-7c0-9 6-14 17-14s17 5 17 14v7" stroke="#48513D" stroke-width="5" fill="none" />
+    <path d="M230 616h31M230 626h24" stroke="#CFD5B9" stroke-width="2" stroke-linecap="round" />
+    <text x="302" y="608" fill="#303A31" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">Travel pouch</text>
+    <text x="302" y="630" fill="#767D73" font-family="Inter,Arial,sans-serif" font-size="10">Bedroom · Wardrobe</text>
+    <text x="302" y="648" fill="#767D73" font-family="Inter,Arial,sans-serif" font-size="10">Top drawer</text>
+    <text x="190" y="724" fill="#303A31" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="750">Places at a glance</text>
+    <g>
+      <rect x="190" y="741" width="88" height="68" rx="18" fill="#F2E8D7" />
+      <path d="M220 766v-6l10-7 10 7v6M224 766v12h12v-12" stroke="#866E4D" stroke-width="2" stroke-linejoin="round" />
+      <text x="205" y="798" fill="#5D6055" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="650">Bedroom</text>
+    </g>
+    <g>
+      <rect x="290" y="741" width="88" height="68" rx="18" fill="#E1EEE0" />
+      <path d="M320 757h28v23h-28zM324 762h20M324 768h20" stroke="#5D7A61" stroke-width="2" stroke-linejoin="round" />
+      <text x="302" y="798" fill="#5D6055" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="650">Living room</text>
+    </g>
+    <g>
+      <rect x="390" y="741" width="88" height="68" rx="18" fill="#F4E4DB" />
+      <path d="M419 760h29v20h-29zM423 755h21v5" stroke="#A16E59" stroke-width="2" stroke-linejoin="round" />
+      <text x="407" y="798" fill="#5D6055" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="650">Kitchen</text>
+    </g>
+    <rect x="190" y="824" width="290" height="49" rx="17" fill="#35483A" />
+    <path d="M310 848h16M318 840v16" stroke="#FFF8E9" stroke-width="2.5" stroke-linecap="round" />
+    <text x="335" y="853" fill="#FFF8E9" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Add a thing</text>
+    <rect x="165" y="885" width="340" height="80" rx="0 0 34 34" fill="#FFFCF6" />
+    <path d="M211 911h17M214 911v15h11v-15M212 908h15" stroke="#8A6B43" stroke-width="2" stroke-linejoin="round" />
+    <text x="202" y="943" fill="#59614F" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700">Home</text>
+    <path d="M287 913h17v13h-17zM290 910h11v3" stroke="#9C9D93" stroke-width="2" stroke-linejoin="round" />
+    <text x="282" y="943" fill="#85877F" font-family="Inter,Arial,sans-serif" font-size="9">Places</text>
+    <path d="M370 913c-8-8-16 3 0 14 16-11 8-22 0-14Z" stroke="#9C9D93" stroke-width="2" />
+    <text x="360" y="943" fill="#85877F" font-family="Inter,Arial,sans-serif" font-size="9">Saved</text>
+    <circle cx="446" cy="916" r="8" stroke="#9C9D93" stroke-width="2" />
+    <path d="M432 933c2-8 26-8 28 0" stroke="#9C9D93" stroke-width="2" stroke-linecap="round" />
+    <text x="432" y="943" fill="#85877F" font-family="Inter,Arial,sans-serif" font-size="9">You</text>
+  </g>
+  <path d="M405 1832h270" stroke="#D9CBB7" stroke-width="2" />
+  <text x="540" y="1877" text-anchor="middle" fill="#586253" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="650" letter-spacing=".5">Pixel Kraft Productions</text>
+  <text x="540" y="1910" text-anchor="middle" fill="#929185" font-family="Inter,Arial,sans-serif" font-size="13">Rakhlo · Home item finder</text>
+</svg>
