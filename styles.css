@@ -1496,33 +1496,39 @@ html[data-theme="light"] .play-store-action:hover {
   filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .26))
 }
 
-/* Fix dotted circle alignment */
 
-.array-app-orbit {
+.array-app-card:hover .array-app-icon {
+  transform: translateY(-5px) rotate(-5deg)
+}
+
+/* Fix roadmap icon orbit alignment */
+
+.journey-card::after {
   display: none;
 }
 
-.array-app-icon {
+.journey-card .journey-icon {
   position: relative;
   overflow: visible;
 }
 
-.array-app-icon::before {
+.journey-card .journey-icon::before {
   content: "";
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 140px;
-  height: 140px;
-  border: 1px dashed var(--app-accent);
+  width: 125px;
+  height: 125px;
+  border: 1px dashed var(--stop-color);
   border-radius: 50%;
   transform: translate(-50%, -50%);
   opacity: 0.35;
   pointer-events: none;
+  transition: transform 0.65s ease;
 }
 
-.array-app-card:hover .array-app-icon {
-  transform: translateY(-5px) rotate(-5deg)
+.journey-card:hover .journey-icon::before {
+  transform: translate(-50%, -50%) rotate(125deg) scale(1.14);
 }
 
 .array-app-index {
