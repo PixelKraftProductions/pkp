@@ -1,6 +1,17 @@
 // Edit this array to update the Pixel Kraft Productions journey.
 window.pkpProjects = [
   {
+    year: "15",
+    type: "FILE MANAGER & MEDIA PLAYER",
+    title: "mPlayer",
+    description:
+      "Manage your files, enjoy your favorite media, and organize your digital world with a powerful, all-in-one offline experience.",
+    color: "#a3d9b6",
+    icon: "./mplayer/assets/icons/mPlayerAndroid.svg",
+    href: "./mplayer/",
+    tags: ["File Manager", "Media Player", "Offline"],
+  },
+  {
     year: "14",
     type: "FILE TRANSFER",
     title: "WiFiles",
@@ -10,18 +21,6 @@ window.pkpProjects = [
     icon: "./wifiles/assets/brand.svg",
     href: "./wifiles/",
     tags: ["Transfer", "Nearby", "Simple"],
-  },
-
-  {
-    year: "01",
-    type: "PHOTO TOOLS",
-    title: "PixelShrink",
-    description:
-      "Compress, resize, convert, and share files with a calm, privacy-first workflow.",
-    color: "#8176ff",
-    icon: "./PixelShrink/pixelshrink-icon.svg",
-    href: "./PixelShrink/",
-    tags: ["Compress", "Resize", "Offline"],
   },
   {
     year: "02",
@@ -45,6 +44,52 @@ window.pkpProjects = [
     href: "./calcio/",
     tags: ["Calculators", "Quick tools", "Everyday"],
   },
+
+  {
+    year: "12",
+    type: "TYPING PRACTICE",
+    title: "TYPiO",
+    description:
+      "Build confidence and rhythm with typing practice that feels focused, clear, and rewarding.",
+    color: "#d9a7ff",
+    icon: "./typio/typio-icon-svg-plum-rose-square.svg",
+    href: "./typio/",
+    tags: ["Typing", "Practice", "Progress"],
+  },
+  {
+    year: "11",
+    type: "CASUAL GAMES",
+    title: "Snakesss",
+    description:
+      "A playful take on a classic with quick sessions and a little more personality.",
+    color: "#99e27c",
+    icon: "./snakesss/assets/Snakesss Android App Icon.svg",
+    href: "./snakesss/",
+    tags: ["Arcade", "Casual", "Play"],
+  },
+  {
+    year: "08",
+    type: "PUZZLES & GAMES",
+    title: "PuzHub",
+    description:
+      "A playful home for small puzzles and satisfying moments of problem solving.",
+    color: "#a78bfa",
+    icon: "./puzhub/assets/puzhub-logo.svg",
+    href: "./puzhub/",
+    tags: ["Puzzles", "Play", "Focus"],
+  },
+  {
+    year: "01",
+    type: "PHOTO TOOLS",
+    title: "PixelShrink",
+    description:
+      "Compress, resize, convert, and share files with a calm, privacy-first workflow.",
+    color: "#8176ff",
+    icon: "./PixelShrink/pixelshrink-icon.svg",
+    href: "./PixelShrink/",
+    tags: ["Compress", "Resize", "Offline"],
+  },
+
   {
     year: "04",
     type: "PHOTO GALLERY",
@@ -89,17 +134,7 @@ window.pkpProjects = [
     href: "./pdftoolbox/",
     tags: ["PDF", "Export", "Tools"],
   },
-  {
-    year: "08",
-    type: "PUZZLES & GAMES",
-    title: "PuzHub",
-    description:
-      "A playful home for small puzzles and satisfying moments of problem solving.",
-    color: "#a78bfa",
-    icon: "./puzhub/assets/puzhub-logo.svg",
-    href: "./puzhub/",
-    tags: ["Puzzles", "Play", "Focus"],
-  },
+
   {
     year: "09",
     type: "QR & BARCODE",
@@ -122,28 +157,7 @@ window.pkpProjects = [
     href: "./rakhlo/",
     tags: ["Remember", "Find", "Home"],
   },
-  {
-    year: "11",
-    type: "CASUAL GAMES",
-    title: "Snakesss",
-    description:
-      "A playful take on a classic with quick sessions and a little more personality.",
-    color: "#99e27c",
-    icon: "./snakesss/assets/Snakesss Android App Icon.svg",
-    href: "./snakesss/",
-    tags: ["Arcade", "Casual", "Play"],
-  },
-  {
-    year: "12",
-    type: "TYPING PRACTICE",
-    title: "TYPiO",
-    description:
-      "Build confidence and rhythm with typing practice that feels focused, clear, and rewarding.",
-    color: "#d9a7ff",
-    icon: "./typio/typio-icon-svg-plum-rose-square.svg",
-    href: "./typio/",
-    tags: ["Typing", "Practice", "Progress"],
-  },
+
   {
     year: "13",
     type: "PRIVACY & SECURITY",

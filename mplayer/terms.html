@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="Explore mPlayer, your offline file manager and media player for Android.">
+    <title>Terms | mPlayer</title>
+    <link rel="icon" href="./assets/icons/mPlayerAndroid.svg" type="image/svg+xml">
+
+    <script>
+        try {
+            const saved = localStorage.getItem('mplayer-theme');
+            document.documentElement.dataset.theme = saved ||
+                (matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark' : 'light');
+        } catch (error) {
+            document.documentElement.dataset.theme = 'dark';
+        }
+    </script>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+<body>
+    
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="./index.html">
+                <img src="./assets/icons/mPlayerAndroid.svg" alt="mPlayer icon">
+                <span>mPlayer<small>PIXEL KRAFT PRODUCTIONS</small></span>
+            </a>
+
+            <nav id="navigation"><a href="./index.html">Home</a><a href="./about.html">About</a><a href="./features.html">Features</a><a href="./how-to-use.html">How to use</a><a href="./faq.html">FAQ</a><a href="./developer.html">Developer</a><a href="./support.html">Support</a></nav>
+
+            <div class="nav-actions">
+<a class="parent-brand"
+   href="../index.html"
+   title="Visit Pixel Kraft Productions"
+   aria-label="Go to Pixel Kraft Productions homepage">
+    <img src="../PKP_Logo.svg"
+         alt="Pixel Kraft Productions">
+</a>
+
+                <button class="icon-button" id="theme-toggle"
+                        aria-label="Change theme">◐</button>
+                <button class="icon-button menu-toggle" id="menu-toggle"
+                        aria-label="Open menu" aria-expanded="false"
+                        aria-controls="navigation">
+                    <svg viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="1.6"
+    stroke-linecap="round" stroke-linejoin="round"
+    aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main>
+        
+    <section class="container page-header">
+        <span class="eyebrow">Legal information</span>
+        <h1>Terms of <span>use.</span></h1>
+        <p>Information about accessing and using mPlayer.</p>
+    </section>
+<section class="container content-section">
+    
+    <article class="content-card reveal">
+        <h2>Application information</h2>
+        <p>mPlayer is distributed through Google Play. Refer to the official listing for availability, compatibility and application information.</p>
+    </article>
+
+    
+    <article class="content-card reveal">
+        <h2>Applicable terms</h2>
+        <p>Any applicable developer terms and Google Play terms should be reviewed before using the application. This page is an informational placeholder and does not replace official legal terms.</p>
+    </article>
+
+    
+    <article class="content-card reveal">
+        <h2>Questions</h2>
+        <p>For questions about applicable terms, visit our <a href="./support.html">support page</a>.</p>
+    </article>
+</section>
+
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand" href="./index.html">
+                        <img src="./assets/icons/mPlayerAndroid.svg" alt="mPlayer">
+                        <span>mPlayer</span>
+                    </a>
+                    <p>Your files. Your media. Your world.</p>
+                    <p>A product by Pixel Kraft Productions.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <a href="./about.html">About mPlayer</a>
+                    <a href="./features.html">Features</a>
+                    <a href="./how-to-use.html">How to use</a>
+                    <a href="./developer.html">Developer</a>
+                    <a href="../index.html">Pixel Kraft Productions</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="./faq.html">FAQ</a>
+                    <a href="./support.html">Support</a>
+                    <a href="./privacy.html">Privacy</a>
+                    <a href="./terms.html">Terms</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.solutiontechseries.mplayer">Google Play</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                © <span class="year">2026</span>
+                Pixel Kraft Productions.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
